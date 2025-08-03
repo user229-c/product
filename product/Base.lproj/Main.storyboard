@@ -1,0 +1,336 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Choose ProductVC-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="chooseProductVC" customModule="product" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="phototask" translatesAutoresizingMaskIntoConstraints="NO" id="hcf-nQ-kl4">
+                                <rect key="frame" x="71.666666666666686" y="151" width="250" height="350"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="350" id="btK-od-d45"/>
+                                    <constraint firstAttribute="width" constant="250" id="uWb-ix-W93"/>
+                                </constraints>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" misplaced="YES" text="Apple Product Line " textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Ox8-sL-kEo">
+                                <rect key="frame" x="108" y="462" width="176.33333333333337" height="23"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="23" id="Rwb-Mn-Mvl"/>
+                                    <constraint firstAttribute="width" constant="176.33000000000001" id="XXy-hw-LcU"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="19"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="bSS-EU-Yi1">
+                                <rect key="frame" x="71" y="747" width="250" height="50"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.68669182559999997" green="0.84229945039999998" blue="1" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <color key="tintColor" systemColor="tableCellBlueTextColor"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Choose Product">
+                                    <fontDescription key="titleFontDescription" type="boldSystem" pointSize="19"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <segue destination="6ef-9L-bm8" kind="show" identifier="chooseViewControl" id="d6B-gU-hHa"/>
+                                </connections>
+                            </button>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" fixedFrame="YES" image="apple.logo" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="EDl-hg-QMh">
+                                <rect key="frame" x="89" y="760.33333333333337" width="46" height="21"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            </imageView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="Ox8-sL-kEo" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="5ed-AQ-bdG"/>
+                            <constraint firstItem="hcf-nQ-kl4" firstAttribute="centerY" secondItem="8bC-Xf-vdC" secondAttribute="centerY" constant="-100" id="Fvk-i6-NzZ"/>
+                            <constraint firstItem="hcf-nQ-kl4" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="LOL-oU-0QU"/>
+                            <constraint firstItem="Ox8-sL-kEo" firstAttribute="centerY" secondItem="8bC-Xf-vdC" secondAttribute="centerY" id="mR0-d5-CeM"/>
+                        </constraints>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="39" y="4"/>
+        </scene>
+        <!--Product View Control-->
+        <scene sceneID="BQK-dd-mSy">
+            <objects>
+                <viewController modalPresentationStyle="fullScreen" id="6ef-9L-bm8" customClass="productViewControl" customModule="product" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="nJn-lq-6uX">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="phototask" translatesAutoresizingMaskIntoConstraints="NO" id="srv-N5-jUc">
+                                <rect key="frame" x="-3.6666666666666572" y="126" width="400.33333333333326" height="200"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="400" id="IrY-1t-l4y"/>
+                                    <constraint firstAttribute="height" constant="200" id="ZQn-ri-yz2"/>
+                                </constraints>
+                            </imageView>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="euN-RQ-SRR">
+                                <rect key="frame" x="80" y="484" width="250" height="50"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.68669182559999997" green="0.84229945039999998" blue="1" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <color key="tintColor" systemColor="tableCellBlueTextColor"/>
+                                <state key="normal" title="Button" image="iphone.gen1" catalog="system"/>
+                                <buttonConfiguration key="configuration" style="plain" title="iphone ">
+                                    <fontDescription key="titleFontDescription" type="boldSystem" pointSize="19"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="iphone:" destination="Sst-rZ-c6d" eventType="touchUpInside" id="d78-ZN-xwP"/>
+                                    <segue destination="M4M-wL-3Pu" kind="show" identifier="iphone" id="aeO-ci-JNq"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="cSH-sf-PPG">
+                                <rect key="frame" x="80" y="574" width="250" height="50"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.87615293649455794" green="1" blue="0.93374955971344131" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <color key="tintColor" red="0.41273475712894503" green="0.86078912019729614" blue="0.65274671249044924" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="iPad ">
+                                    <fontDescription key="titleFontDescription" type="boldSystem" pointSize="19"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="ipad:" destination="Sst-rZ-c6d" eventType="touchUpInside" id="ssl-dG-roL"/>
+                                    <segue destination="hmc-yp-NO5" kind="show" identifier="ipad" id="DZR-q9-c9g"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="RbT-5e-JW3">
+                                <rect key="frame" x="80" y="652" width="250" height="50"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.84279591694125655" green="0.85592628114060409" blue="1" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <color key="tintColor" red="0.58956907908078426" green="0.49690718977206649" blue="0.86078912019999998" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="MacBook Pro ">
+                                    <fontDescription key="titleFontDescription" type="boldSystem" pointSize="19"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="macBook:" destination="Sst-rZ-c6d" eventType="touchUpInside" id="MJ0-8O-nAb"/>
+                                    <segue destination="H1W-gZ-xIV" kind="show" identifier="macBook" id="k2V-NR-KI4"/>
+                                </connections>
+                            </button>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" fixedFrame="YES" image="ipad.gen1" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="QE4-A0-YHV">
+                                <rect key="frame" x="128" y="588.66666666666663" width="18" height="21"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="tintColor" red="0.41273475710000002" green="0.86078912019999998" blue="0.65274671250000005" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                            </imageView>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" fixedFrame="YES" image="macbook" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="ojb-oE-KfY">
+                                <rect key="frame" x="118" y="666.33333333333337" width="28" height="21"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="tintColor" red="0.5895690791" green="0.49690718979999998" blue="0.86078912019999998" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                            </imageView>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" fixedFrame="YES" image="iphone.gen1" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="Ok1-RV-OX3">
+                                <rect key="frame" x="128" y="498.33333333333326" width="18" height="21"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            </imageView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="5g0-xq-on4"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="srv-N5-jUc" firstAttribute="centerX" secondItem="nJn-lq-6uX" secondAttribute="centerX" id="1GQ-YF-Zqf"/>
+                            <constraint firstItem="srv-N5-jUc" firstAttribute="centerY" secondItem="nJn-lq-6uX" secondAttribute="centerY" constant="-200" id="DkB-zk-jlH"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="FGc-tz-nl3"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="3qF-j1-qOi" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+                <exit id="Sst-rZ-c6d" userLabel="Exit" sceneMemberID="exit"/>
+            </objects>
+            <point key="canvasLocation" x="896.94656488549617" y="3.5211267605633805"/>
+        </scene>
+        <!--View Controller-->
+        <scene sceneID="6ua-VH-62o">
+            <objects>
+                <viewController modalPresentationStyle="fullScreen" id="M4M-wL-3Pu" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="FT4-9o-xoe">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="iphone" translatesAutoresizingMaskIntoConstraints="NO" id="emr-wD-6V4">
+                                <rect key="frame" x="-3.6666666666666572" y="176" width="400.33333333333326" height="200"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="400" id="MST-xr-bZR"/>
+                                    <constraint firstAttribute="height" constant="200" id="rTD-37-0dm"/>
+                                </constraints>
+                            </imageView>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="xJN-x6-tkX">
+                                <rect key="frame" x="71" y="667" width="250" height="50"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.68669182559999997" green="0.84229945039999998" blue="1" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <color key="tintColor" systemColor="tableCellBlueTextColor"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Choose Product">
+                                    <fontDescription key="titleFontDescription" type="boldSystem" pointSize="19"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="chooseProductInProduct:" destination="5lA-uN-N4O" eventType="touchUpInside" id="qO4-Ax-S9m"/>
+                                    <segue destination="6ef-9L-bm8" kind="show" identifier="chooseProductInProduct" id="yFa-tf-15Y"/>
+                                </connections>
+                            </button>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" fixedFrame="YES" image="apple.logo" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="Yjy-dd-qBt">
+                                <rect key="frame" x="81" y="677" width="46" height="21"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="iPhone 15" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="UN6-mQ-rXL">
+                                <rect key="frame" x="157" y="381" width="88" height="23"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="19"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="FK5-Km-qQA"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="emr-wD-6V4" firstAttribute="centerY" secondItem="FT4-9o-xoe" secondAttribute="centerY" constant="-150" id="A5M-C1-rYx"/>
+                            <constraint firstItem="emr-wD-6V4" firstAttribute="centerX" secondItem="FT4-9o-xoe" secondAttribute="centerX" id="FoT-tR-pGT"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="awo-Q8-dqp"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="XsS-P2-EJo" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+                <exit id="5lA-uN-N4O" userLabel="Exit" sceneMemberID="exit"/>
+            </objects>
+            <point key="canvasLocation" x="1712" y="4"/>
+        </scene>
+        <!--View Controller-->
+        <scene sceneID="Fbd-T3-zcn">
+            <objects>
+                <viewController modalPresentationStyle="fullScreen" id="hmc-yp-NO5" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="gls-pi-hQh">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="ipad" translatesAutoresizingMaskIntoConstraints="NO" id="hgE-4m-Xzj">
+                                <rect key="frame" x="-3.6666666666666572" y="176" width="400.33333333333326" height="200"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="400" id="UgN-4n-xHn"/>
+                                    <constraint firstAttribute="height" constant="200" id="VK0-0a-kFM"/>
+                                </constraints>
+                            </imageView>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="MZV-ZU-FRK">
+                                <rect key="frame" x="75" y="657" width="250" height="50"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.68669182559999997" green="0.84229945039999998" blue="1" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <color key="tintColor" systemColor="tableCellBlueTextColor"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Choose Product">
+                                    <fontDescription key="titleFontDescription" type="boldSystem" pointSize="19"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <segue destination="6ef-9L-bm8" kind="show" identifier="chooseProductInProduct" id="Zsr-VD-0mQ"/>
+                                </connections>
+                            </button>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" fixedFrame="YES" image="apple.logo" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="S2Y-4W-8dL">
+                                <rect key="frame" x="85" y="667" width="46" height="21"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="iPad" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="KOq-Wd-w5O">
+                                <rect key="frame" x="179" y="381" width="40" height="23"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="19"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="kjC-At-5vf"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="hgE-4m-Xzj" firstAttribute="centerX" secondItem="gls-pi-hQh" secondAttribute="centerX" id="SPF-8K-Qp5"/>
+                            <constraint firstItem="hgE-4m-Xzj" firstAttribute="centerY" secondItem="gls-pi-hQh" secondAttribute="centerY" constant="-150" id="hh9-yV-Rgo"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="Xs2-AZ-se4"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="qIe-UZ-ZcC" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="378" y="737"/>
+        </scene>
+        <!--View Controller-->
+        <scene sceneID="MpO-AY-aNm">
+            <objects>
+                <viewController modalPresentationStyle="fullScreen" id="H1W-gZ-xIV" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="JbA-Od-X3Y">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="macbook" translatesAutoresizingMaskIntoConstraints="NO" id="fAc-76-za1">
+                                <rect key="frame" x="-3.6666666666666572" y="176" width="400.33333333333326" height="200"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="400" id="2YS-Bp-12c"/>
+                                    <constraint firstAttribute="height" constant="200" id="McQ-IZ-CUn"/>
+                                </constraints>
+                            </imageView>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="iUr-hg-eEI">
+                                <rect key="frame" x="71" y="643" width="250" height="50"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" red="0.68669182559999997" green="0.84229945039999998" blue="1" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <color key="tintColor" systemColor="tableCellBlueTextColor"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Choose Product">
+                                    <fontDescription key="titleFontDescription" type="boldSystem" pointSize="19"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <segue destination="6ef-9L-bm8" kind="show" identifier="chooseProductInProduct" id="dnB-8v-WII"/>
+                                </connections>
+                            </button>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" fixedFrame="YES" image="apple.logo" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="wMN-f5-5TR">
+                                <rect key="frame" x="81" y="653" width="46" height="21"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Mac Book " textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="C1Q-c3-Zj9">
+                                <rect key="frame" x="150" y="380" width="93" height="23"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="19"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="wIQ-cN-GYb"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="fAc-76-za1" firstAttribute="centerX" secondItem="JbA-Od-X3Y" secondAttribute="centerX" id="RrJ-Ix-ZbX"/>
+                            <constraint firstItem="fAc-76-za1" firstAttribute="centerY" secondItem="JbA-Od-X3Y" secondAttribute="centerY" constant="-150" id="VCD-IZ-KcD"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="0tW-dt-l82"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="m00-Tu-Tao" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1408" y="737"/>
+        </scene>
+    </scenes>
+    <inferredMetricsTieBreakers>
+        <segue reference="k2V-NR-KI4"/>
+        <segue reference="dnB-8v-WII"/>
+    </inferredMetricsTieBreakers>
+    <resources>
+        <image name="apple.logo" catalog="system" width="105" height="128"/>
+        <image name="ipad" width="225" height="225"/>
+        <image name="ipad.gen1" catalog="system" width="109" height="128"/>
+        <image name="iphone" width="700" height="700"/>
+        <image name="iphone.gen1" catalog="system" width="112" height="128"/>
+        <image name="macbook" width="240" height="210"/>
+        <image name="macbook" catalog="system" width="128" height="71"/>
+        <image name="phototask" width="900" height="900"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="tableCellBlueTextColor">
+            <color red="0.0" green="0.47843137250000001" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>
